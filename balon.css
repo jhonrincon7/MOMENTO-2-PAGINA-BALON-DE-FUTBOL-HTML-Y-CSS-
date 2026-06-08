@@ -1,0 +1,42 @@
+body{
+    font-family: Arial, sans-serif;
+}
+.button{
+    padding: 10px;
+    margin-top: 10px;
+}
+.menu a{
+    text-decoration: none;
+    color: black;
+    margin-left: 10px;
+}
+.menu a:hover{
+    color: blue;
+}
+.seccion{
+    text-align: center;
+    margin: 30px;
+}
+.cajas{
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 15px;
+}
+.caja{
+    border: 1px solid rgb(9, 194, 19);
+    padding: 15px;
+    width: 180px;
+}
+.caja:hover{
+    background-color: rgb(202, 224, 0);
+}
+.button:hover{
+    background-color: rgb(255, 123, 0);
+}
+footer{
+    text-align: center;
+    padding: 15px;
+    background-color: rgb(4, 117, 0);
+    margin-top: 20px;
+}
